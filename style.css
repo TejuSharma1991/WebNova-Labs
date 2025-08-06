@@ -18,11 +18,15 @@ h1{
     text-align: center;
 }
 nav {
+    display: flex;
+    flex-direction: column;
+    flex-basis: 100px;
     background-color: #333;
     color: white;
     padding: 10px 0;
 }
 nav ul {
+    
     list-style: none;
     padding: 0;
     text-align: center;
@@ -36,10 +40,12 @@ nav ul li a {
     color: white;
     text-decoration: none;
 }
+
 nav ul li a:hover {
     text-decoration: underline; 
     color: yellow;
 }
+
 footer {
     background-color: #333;
     color: white;
@@ -50,7 +56,9 @@ footer {
     width: 100%;
 }
 ul li{
-   display: block;
+   display: flex;
+   flex-direction: column;
+   flex-basis: 100px;
    color:crimson;
    font-size: 20px;
    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
@@ -84,3 +92,33 @@ footer p {
     text-align: center;
     margin-top: 20px;
 }
+ 
+      @media screen and (min-width: 375px) and (max-width: 1024px) {
+       nav ul li a {
+        display: flex;
+        flex-wrap: wrap;
+        flex-direction: column;
+       }
+    }
+@media screen and (min-width: 375px) and (max-width: 1024px) {
+    
+    .images img {
+        display:flex;
+        flex-wrap: wrap;
+        width: 100%;
+        height: auto;
+    }   
+    
+}
+
+
+    
+@media screen and (max-width: 1024px) {
+    .para_1{
+        color:darkmagenta; 
+        font-size: 20px;
+    }
+    }
+    
+
+  
