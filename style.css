@@ -121,4 +121,33 @@ footer p {
     }
     
 
+  @media screen  and(min-width:375px) and (max-width: 1024px) {
   
+    #About_ousImg {
+        display:flex;
+        width: 100%;
+        height: auto;
+        margin: 0 auto;
+    }
+  }
+@media screen and(min-width: 375px) and (max-width: 1024px) {
+    
+  .images{
+    display: flex;  
+    flex-wrap:wrap;
+    justify-content: center;
+    align-items: center;
+  }
+    
+}
+@media screen and(min-width: 375px) and (max-width: 1024px) {
+    #services {
+        display:flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        height: auto;
+       
+    }
+}
